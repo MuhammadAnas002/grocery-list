@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <h1>Grocery list</h1>
+        <div class="inpDiv">
+            <div class="inner">
+                <input id="userInp" type="text" placeholder="Add an item">
+                <button id="addnewitem" class="themBtn" onclick="addData('all')">Add item</button>
+            </div>
+            <div class="inner">
+                <button id="mar" class="deleteBtn" onclick="deletAllItem()">Delete All Item</button>
+                <button class="deleteBtn" onclick="deletCheckedData()">Delete Checked Item</button>
+            </div>
+        </div>
+        <div class="listDiv">
+            <ul>
+                <li>
+                    <input type="checkbox">
+                    <span>item</span>
+                    <button>Delete</button>
+                </li>
+            </ul>
+        </div>
+        <div class="btnDiv">
+            <button class="themBtn" onclick="showData('all')">All Item - 0</button>
+            <button class="themBtn" onclick="showData('Purchased')">All Purchased - 0</button>
+            <button class="themBtn" onclick="showData('remaining')">All Remaning - 0</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
